@@ -1,0 +1,47 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-image: url(/1000100361.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#circle {
+  width: 150px;
+  height: 150px;
+  
+  background: black;
+  box-shadow: 0px 0px 0.5px 1px white;
+  border-radius: 50%;
+  transform: translateY(2px) scale(0.995);
+    position: absolute;
+    top: 50%;
+  transition: 0.09s;
+  
+}
+.body{
+  background-color: rgba(67, 67, 67, 1);
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#num{ 
+  position: absolute;
+  top: 10%;
+  font-family: Science Gothic;
+  color: white;
+  
+}
+
+.img{
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+#circle:active{
+  transform: translateY(2px) scale(0.995);
+  box-shadow: 0px 0px 4px 7px white;
+}
+
